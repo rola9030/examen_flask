@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+    color: #222;
+}
+
+/* Menú principal */
+.menu-contenedor {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 20px;
+}
+
+.btn-menu {
+    width: 210px;
+    height: 210px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: normal;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+    .btn-menu:hover {
+        transform: translateY(-3px);
+        opacity: 0.92;
+    }
+
+.btn-ej1 {
+    background-color: #b400a6; /* Morado / magenta similar al ejemplo */
+}
+
+.btn-ej2 {
+    background-color: #84c41c; /* Verde lima similar al ejemplo */
+}
+
+/* Tarjetas de formulario */
+.form-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 15px;
+}
+
+.tarjeta-form {
+    width: 100%;
+    max-width: 720px;
+    background-color: #ffffff;
+    padding: 30px 40px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+}
+
+    .tarjeta-form h1 {
+        text-align: center;
+        margin-top: 0;
+        margin-bottom: 28px;
+        font-size: 32px;
+        color: #2c3034;
+    }
+
+.campo {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+    .campo label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 16px;
+        color: #444;
+    }
+
+    .campo input {
+        width: 100%;
+        padding: 10px 12px;
+        font-size: 15px;
+        border: 1px solid #c5c5c5;
+        border-radius: 3px;
+    }
+
+.acciones {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.btn-enviar {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+    .btn-enviar:hover {
+        background-color: #0069d9;
+    }
+
+.resultado {
+    margin-top: 24px;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+    .resultado p {
+        margin: 4px 0;
+    }
+
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #555;
+    text-decoration: none;
+}
+
+    .volver:hover {
+        text-decoration: underline;
+    }
